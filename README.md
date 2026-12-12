@@ -13,4 +13,4 @@ Study at Airlangga Univeristy
 
 - **[BarberUTS](https://github.com/HammamPalembang/BARBERUTS)**: MidTerm semester 3
 - **[Rusdi-CUT](https://github.com/RizzalAyyasy-7/Rusdi-CUT)**: FinalTerm semester 3 
-- **[Rusdi-CUT](https://github.com/HammamPalembang/PemrogramanBasisData-UAS)**: FinalTerm DataBase semester 3
+- **[Pemrograman Basis Data](https://github.com/HammamPalembang/PemrogramanBasisData-UAS)**: FinalTerm DataBase semester 3
