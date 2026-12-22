@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./Kartu%20nama.svg" alt="Kartu nama Hammam" width="768">
+</p>
 # Hello, my name is Hammam 👋
 
 Study at Airlangga Univeristy
